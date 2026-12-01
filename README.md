@@ -75,9 +75,10 @@
 | 1.25 (TB2) | 10/11/2026 | Goñe Araccata, Esther Abigail | Desarrollo de<br>Capítulo VII: Product Implementation, Validation & Deployment<br>Sección 7.1. Software Configuration Management<br>Sección 7.2. Solution Implementation. |
 | 1.26 (TB2) | 12/11/2026 | Solis Santa Cruz, Giancarlo Rafael | Desarrollo de<br>Capítulo VII: entrevistas de validación (una por cada segmento), evaluación heurística y apoyo en el desarrollo de la aplicación móvil. |
 | 1.27 (TB2) | 14/11/2026 | Encalada Salazar, Alexis | Desarrollo de<br>Project Report Collaboration Insights<br>Sección 6.2.1. Organization Systems<br>Secciones 6.4.3.1 y 6.4.4.1 de la aplicación móvil<br>Sección 7.2.1. Sprint 1<br>Sección 7.4. Video About-the-Product<br>Publicación del APK (7.1.4) y Anexo B. |
-| 1.28 (TF) | 24/11/2026 | Encalada Salazar, Alexis | Desarrollo de<br>Secciones 3.2 y 3.4: historias US45 a US50<br>Sección 7.2.2.1. Sprint Planning 2<br>Sección 7.2.2.2. Sprint Backlog 2<br>Sección 7.2.2.4. Pruebas de aceptación del Sprint 2 |
 | 1.28 (TB2) | 14/11/2026 | Encalada Salazar, Alexis | Revisión de<br>Índice, portada y Student Outcome<br>Diagramas de la sección 4.2.2. Candidate Context Discovery<br>Bibliografía<br>Conclusiones y recomendaciones. |
 | 1.29 (TB2) | 14/11/2026 | Encalada Salazar, Alexis | Revisión de<br>Enlaces y textos pendientes del informe<br>Índice de la sección 7.3 y de Conclusiones, Bibliografía y Anexos<br>Anexos A y B: videos de exposición y About-the-Team. |
+| 1.30 (TF) | 24/11/2026 | Encalada Salazar, Alexis | Desarrollo de<br>Secciones 3.2 y 3.4: historias US45 a US50<br>Sección 7.2.2.1. Sprint Planning 2<br>Sección 7.2.2.2. Sprint Backlog 2<br>Sección 7.2.2.4. Pruebas de aceptación del Sprint 2 |
+| 1.31 (TF) | 01/12/2026 | Encalada Salazar, Alexis | Desarrollo de<br>Sección 4.1.1. Design Purpose: papel de las tecnologías emergentes y uso propuesto de n8n<br>Recomendaciones y Bibliografía. |
 
 ---
 
@@ -1271,6 +1272,45 @@ en que cada endpoint recuerde comprobarlo.
 A ello se suma una restricción de contexto que condiciona todo lo demás: el equipo es reducido, con
 disponibilidad limitada, y debe entregar una solución desplegada y demostrable dentro del ciclo
 académico, sobre infraestructura de costo cero o mínimo.
+
+**Papel de las tecnologías emergentes en la solución**
+
+SEMS integra IoT, computación en la nube y analítica de datos para que el comercio actúe antes de
+que el pico de demanda fije el cargo por potencia del mes. El IoT permite medir el consumo de cada
+local y de cada zona en tiempo real: cada medidor envía sus lecturas a la API
+(`POST /api/v1/ingest/readings`) con una credencial propia (`X-Meter-Key`), y cada lectura se compara
+con la potencia contratada para avisar mientras todavía queda margen. La computación en la nube
+permite operar la plataforma sin infraestructura propia y a costo cero: el backend se ejecuta en
+Render, la aplicación web en Vercel, la Landing Page en GitHub Pages y la aplicación móvil se
+distribuye por GitHub Releases y Firebase App Distribution, todo publicado de forma automática con
+GitHub Actions. La analítica de datos convierte las lecturas en información accionable: marca como
+anómalo un día cuyo consumo supera en dos desviaciones típicas la media de los días anteriores
+(con al menos siete días de historia), genera recomendaciones a partir del consumo en hora punta y
+de la zona que más gasta, y proyecta el recibo del mes.
+
+En esta versión la analítica emplea reglas estadísticas explícitas y no un modelo de inteligencia
+artificial, por una decisión deliberada: una alerta que el cliente no entiende no la atiende.
+Incorporar inteligencia artificial para pronosticar picos de demanda se justificaría solo si,
+frente a la regla fija del porcentaje de la potencia contratada, permite anticipar el aviso o
+reducir las alertas falsas sin dejar pasar excesos reales.
+
+**Uso propuesto de n8n**
+
+n8n coordinaría el flujo de notificación y escalamiento que sigue a una alerta de demanda. Cuando el
+backend registra una alerta, enviaría un *webhook* a n8n; el flujo evaluaría las reglas de
+escalamiento del local (franja horaria y rol del responsable), enviaría el aviso por WhatsApp o
+Telegram al supervisor y al técnico —el canal que solicitó el supervisor de la cadena de
+conveniencia entrevistado (sección 2.2.2)—, escalaría la alerta al administrador de la organización
+si no se reconoce dentro de un plazo definido y registraría cada acción en una hoja de seguimiento.
+El mismo mecanismo permitiría enviar cada mes el reporte de consumo al área de finanzas del
+cliente.
+
+La incorporación de n8n se justifica porque traslada las integraciones con canales externos fuera
+del backend: el núcleo del producto —la evaluación de demanda y el cálculo tarifario— permanece
+aislado y cubierto por pruebas, y los flujos de aviso pueden modificarse sin cambiar código.
+Además, n8n actuaría después de que la alerta queda registrada, de modo que no añade latencia a la
+detección, que es el atributo de calidad prioritario del producto. Para el presente trabajo, el uso
+de n8n se considera una mejora futura del proyecto, por lo que no forma parte de la solución actual.
 
 ### 4.1.2. Attribute-Driven Design Inputs
 
@@ -5399,6 +5439,8 @@ redacción y orientación antes que hacia cambios de funcionalidad.
   ambos recayeron en una sola persona, lo que concentra el conocimiento y el riesgo.
 - Mantener activo el plan de Render durante las evaluaciones o programar una petición de
   calentamiento, porque el arranque en frío del backend demora más de un minuto.
+- Incorporar n8n como orquestador de notificaciones en una siguiente versión, empezando por el
+  aviso de demanda por WhatsApp con escalamiento, según la propuesta de la sección 4.1.1.
 
 ## Bibliografía
 
@@ -5417,6 +5459,7 @@ redacción y orientación antes que hacia cambios de funcionalidad.
 - Google. (s. f.). *Material Design 3*. https://m3.material.io
 - Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3rd ed.). O'Reilly Media.
 - Ministerio de Energía y Minas. (2025). *Anuario estadístico de electricidad 2024. Capítulo 5: Distribución de energía eléctrica* [cuadro 5.3.3.1, venta mensual de energía eléctrica por sector económico]. MINEM. https://www.gob.pe/institucion/minem/informes-publicaciones/7324144-anuario-estadistico-de-electricidad-2024
+- n8n GmbH. (s. f.). *n8n documentation*. https://docs.n8n.io/
 - Nielsen, J. (1994). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
 - OpenAPI Initiative. (2021). *OpenAPI Specification v3.1.0*. https://spec.openapis.org/oas/v3.1.0
 - Organismo Supervisor de la Inversión en Energía y Minería. (s. f.). *Anexo B: Opciones tarifarias y condiciones de aplicación de las tarifas a usuario final*. OSINERGMIN. https://www.osinergmin.gob.pe/Resoluciones/pdf/ANEXO_B_Resolucion_1908.pdf
