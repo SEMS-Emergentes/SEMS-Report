@@ -79,6 +79,7 @@
 | 1.29 (TB2) | 14/11/2026 | Encalada Salazar, Alexis | Revisión de<br>Enlaces y textos pendientes del informe<br>Índice de la sección 7.3 y de Conclusiones, Bibliografía y Anexos<br>Anexos A y B: videos de exposición y About-the-Team. |
 | 1.30 (TF) | 24/11/2026 | Encalada Salazar, Alexis | Desarrollo de<br>Secciones 3.2 y 3.4: historias US45 a US50<br>Sección 7.2.2.1. Sprint Planning 2<br>Sección 7.2.2.2. Sprint Backlog 2<br>Sección 7.2.2.4. Pruebas de aceptación del Sprint 2 |
 | 1.31 (TF) | 01/12/2026 | Encalada Salazar, Alexis | Desarrollo de<br>Sección 4.1.1. Design Purpose: papel de las tecnologías emergentes y uso propuesto de n8n<br>Recomendaciones y Bibliografía. |
+| 1.32 (TF) | 04/12/2026 | Encalada Salazar, Alexis | Desarrollo de<br>Secciones 7.2.2.2 y 7.2.2.4 a 7.2.2.9 del Sprint 2<br>Renumeración de las secciones 7.2.2.3 y 7.2.2.5<br>Conclusiones, recomendaciones y Student Outcome (TF). |
 
 ---
 
@@ -214,8 +215,14 @@ colaboración en los repositorios de producto se detalla en la sección 7.2.1.9.
       - [7.2.1.9. Team Collaboration Insights during Sprint](README.md#7219-team-collaboration-insights-during-sprint)
     - [7.2.2. Sprint 2](README.md#722-sprint-2)
       - [7.2.2.1. Sprint Planning 2](README.md#7221-sprint-planning-2)
-      - [7.2.2.2. Sprint Backlog 2](README.md#7222-sprint-backlog-2)
-      - [7.2.2.4. Testing Suite Evidence for Sprint Review](README.md#7224-testing-suite-evidence-for-sprint-review)
+      - [7.2.2.2. Aspect Leaders and Collaborators](README.md#7222-aspect-leaders-and-collaborators)
+      - [7.2.2.3. Sprint Backlog 2](README.md#7223-sprint-backlog-2)
+      - [7.2.2.4. Development Evidence for Sprint Review](README.md#7224-development-evidence-for-sprint-review)
+      - [7.2.2.5. Testing Suite Evidence for Sprint Review](README.md#7225-testing-suite-evidence-for-sprint-review)
+      - [7.2.2.6. Execution Evidence for Sprint Review](README.md#7226-execution-evidence-for-sprint-review)
+      - [7.2.2.7. Services Documentation Evidence for Sprint Review](README.md#7227-services-documentation-evidence-for-sprint-review)
+      - [7.2.2.8. Software Deployment Evidence for Sprint Review](README.md#7228-software-deployment-evidence-for-sprint-review)
+      - [7.2.2.9. Team Collaboration Insights during Sprint](README.md#7229-team-collaboration-insights-during-sprint)
   - [7.3. Validation Interviews](README.md#73-validation-interviews)
     - [7.3.1. Diseño de Entrevistas](README.md#731-diseño-de-entrevistas)
     - [7.3.2. Registro de Entrevistas](README.md#732-registro-de-entrevistas)
@@ -235,7 +242,7 @@ El curso 1ASI0728 contribuye al logro de la **Competencia ABET 3 — Comunicaci�
 | **Criterio específico** | **Acciones realizadas** | **Conclusiones** |
 | :--- | :--- | :--- |
 | **Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería.** | **Encalada Salazar, Alexis**<br>**AV1**<br>Coordinó y presentó los resultados del EventStorming y de las historias de usuario, explicando las decisiones del dominio y relacionándolas con las necesidades identificadas.<br>**TB1**<br>Expuso y sustentó las decisiones de diseño UX/UI de las aplicaciones, explicando los flujos principales y su relación con los perfiles de usuario.<br>**TB2**<br>Lideró la exposición del TB2: presentó el Sprint 1, la arquitectura implementada y el recorrido de las aplicaciones web y móvil desplegadas, relacionando cada funcionalidad con la propuesta de valor de SEMS.<br><br>**Goñe Araccata, Esther Abigail**<br>**AV1**<br>Explicó los resultados del Impact Mapping de ambos User Persona y argumentó la organización de los diagramas C4 como representación de la solución.<br>**TB1**<br>Presentó el sistema de etiquetado y los mecanismos de búsqueda y filtrado, justificando la selección de términos y criterios de consulta para usuarios técnicos y no técnicos.<br>**TB2**<br>Explicó la configuración del entorno, la gestión del código fuente y el flujo de despliegue de la solución, justificando las convenciones adoptadas por el equipo.<br><br>**Gómez Flores, Daniela Araceli**<br>**AV1**<br>Condujo las entrevistas de ambos segmentos y comunicó los hallazgos obtenidos de manera objetiva, diferenciando las necesidades y comportamientos de los participantes.<br>**TB1**<br>Explicó las decisiones de SEO, metaetiquetas y navegación de la solución, relacionándolas con la localización del contenido y el recorrido esperado del usuario.<br>**TB2**<br>Presentó las evidencias de las entrevistas de validación y los hallazgos de la evaluación heurística, y expuso su aporte al desarrollo de la aplicación móvil.<br><br>**Solis Santa Cruz, Giancarlo Rafael**<br>**AV1**<br>Analizó y comunicó los hallazgos de las entrevistas mediante el User Task Matrix y los As-Is Scenario Maps, vinculando las tareas observadas con los problemas de los usuarios.<br>**TB1**<br>Presentó y argumentó las reglas generales de estilo y las pautas para web, dispositivos móviles y otros dispositivos, considerando accesibilidad, claridad y consistencia visual.<br>**TB2**<br>Expuso los resultados de las entrevistas de validación con ambos segmentos y de la evaluación heurística, explicando las mejoras propuestas a partir de ellos.<br><br>**Sulca Silva, Melisa Geraldine**<br>**AV1**<br>Explicó los resultados de las entrevistas y sustentó la construcción del User Persona y del Empathy Map del primer segmento a partir de evidencias recopiladas.<br>**TB1**<br>Presentó el wireframe y el mock-up de la Landing Page, comunicando la jerarquía de contenidos, los llamados a la acción y la propuesta de valor de SEMS.<br>**TB2**<br>Presentó evidencias de validación y hallazgos de la evaluación heurística, y explicó las vistas de la aplicación móvil en las que participó. | **AV1:** El equipo comunicó oralmente los hallazgos de investigación y las decisiones iniciales de análisis y modelado, adaptando sus explicaciones a las perspectivas del equipo y de los usuarios representados.<br>**TB1:** El equipo sustentó las decisiones de estilo, arquitectura de información y diseño UX/UI, relacionándolas con objetivos de negocio, tareas de usuario y criterios de accesibilidad.<br>**TB2:** El equipo sustentó la implementación del Sprint 1 y los resultados de la validación con usuarios, demostrando las aplicaciones desplegadas y vinculando los hallazgos con las mejoras planificadas. |
-| **Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería.** | **Encalada Salazar, Alexis**<br>**AV1**<br>Estructuró el reporte y documentó los resultados del EventStorming y de las historias de usuario, organizando la información para facilitar su revisión.<br>**TB1**<br>Documentó el diseño UX/UI de las aplicaciones mediante la descripción de vistas, componentes, wireframes y wireflows, relacionando cada decisión con los objetivos funcionales de SEMS.<br>**TB2**<br>Documentó el Sprint 1 (planning, backlog, evidencias de desarrollo, pruebas, despliegue y colaboración), la sección 6.2.1, los mock-ups y user flows de la aplicación móvil y el video About-the-Product, y consolidó la revisión final del informe.<br><br>**Goñe Araccata, Esther Abigail**<br>**AV1**<br>Redactó y organizó los resultados del Impact Mapping y de los diagramas C4, presentando de forma ordenada la relación entre objetivos, actores y arquitectura.<br>**TB1**<br>Documentó el sistema de etiquetas, equivalencias y términos restringidos, además de los criterios de búsqueda y filtrado contextual por vista.<br>**TB2**<br>Redactó las secciones 7.1 y 7.2, describiendo la configuración del entorno, el control de versiones, las guías de estilo y la configuración de despliegue.<br><br>**Gómez Flores, Daniela Araceli**<br>**AV1**<br>Registró y sintetizó las entrevistas de ambos segmentos, documentando los hallazgos que sustentaron los User Persona y Empathy Maps.<br>**TB1**<br>Redactó las especificaciones de SEO, metaetiquetas y navegación, estableciendo criterios verificables para la presencia digital y la orientación del usuario.<br>**TB2**<br>Registró evidencias de las entrevistas de validación y documentó hallazgos de la evaluación heurística, además de apoyar el desarrollo de la aplicación móvil.<br><br>**Solis Santa Cruz, Giancarlo Rafael**<br>**AV1**<br>Documentó las tareas, necesidades y escenarios actuales mediante el User Task Matrix y los As-Is Scenario Maps, utilizando una estructura clara para comunicar los hallazgos.<br>**TB1**<br>Formalizó las pautas de estilo general y multiplataforma, incluyendo criterios de jerarquía visual, consistencia, accesibilidad y adaptación a distintos dispositivos.<br>**TB2**<br>Documentó el diseño y el registro de las entrevistas de validación y la evaluación heurística, con sus tablas de hallazgos y niveles de severidad.<br><br>**Sulca Silva, Melisa Geraldine**<br>**AV1**<br>Elaboró y documentó el User Persona y el Empathy Map del primer segmento, conectando sus características, motivaciones y frustraciones con la evidencia de las entrevistas.<br>**TB1**<br>Elaboró el wireframe y el mock-up de la Landing Page, documentando la distribución de contenidos, la jerarquía visual y los puntos de conversión.<br>**TB2**<br>Documentó evidencias de validación y hallazgos de la evaluación heurística, y apoyó el desarrollo de la aplicación móvil. | **AV1:** El equipo consolidó por escrito la evidencia de investigación, análisis de usuarios y modelado de la solución mediante artefactos trazables y comprensibles para distintas audiencias.<br>**TB1:** El equipo documentó de manera estructurada las decisiones de estilo, información, navegación y diseño de interfaces, produciendo una base común para la evaluación y evolución de los productos digitales.<br>**TB2:** El equipo documentó la implementación, las pruebas, el despliegue y la validación de la solución, de modo que cada evidencia pueda revisarse y reproducirse. |
+| **Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería.** | **Encalada Salazar, Alexis**<br>**AV1**<br>Estructuró el reporte y documentó los resultados del EventStorming y de las historias de usuario, organizando la información para facilitar su revisión.<br>**TB1**<br>Documentó el diseño UX/UI de las aplicaciones mediante la descripción de vistas, componentes, wireframes y wireflows, relacionando cada decisión con los objetivos funcionales de SEMS.<br>**TB2**<br>Documentó el Sprint 1 (planning, backlog, evidencias de desarrollo, pruebas, despliegue y colaboración), la sección 6.2.1, los mock-ups y user flows de la aplicación móvil y el video About-the-Product, y consolidó la revisión final del informe.<br>**TF**<br>Documentó el Sprint 2 (planning, aspect leaders, backlog, evidencias de desarrollo, pruebas, ejecución, servicios, despliegue y colaboración) con capturas de las aplicaciones en producción, y actualizó las conclusiones y recomendaciones del informe.<br><br>**Goñe Araccata, Esther Abigail**<br>**AV1**<br>Redactó y organizó los resultados del Impact Mapping y de los diagramas C4, presentando de forma ordenada la relación entre objetivos, actores y arquitectura.<br>**TB1**<br>Documentó el sistema de etiquetas, equivalencias y términos restringidos, además de los criterios de búsqueda y filtrado contextual por vista.<br>**TB2**<br>Redactó las secciones 7.1 y 7.2, describiendo la configuración del entorno, el control de versiones, las guías de estilo y la configuración de despliegue.<br><br>**Gómez Flores, Daniela Araceli**<br>**AV1**<br>Registró y sintetizó las entrevistas de ambos segmentos, documentando los hallazgos que sustentaron los User Persona y Empathy Maps.<br>**TB1**<br>Redactó las especificaciones de SEO, metaetiquetas y navegación, estableciendo criterios verificables para la presencia digital y la orientación del usuario.<br>**TB2**<br>Registró evidencias de las entrevistas de validación y documentó hallazgos de la evaluación heurística, además de apoyar el desarrollo de la aplicación móvil.<br><br>**Solis Santa Cruz, Giancarlo Rafael**<br>**AV1**<br>Documentó las tareas, necesidades y escenarios actuales mediante el User Task Matrix y los As-Is Scenario Maps, utilizando una estructura clara para comunicar los hallazgos.<br>**TB1**<br>Formalizó las pautas de estilo general y multiplataforma, incluyendo criterios de jerarquía visual, consistencia, accesibilidad y adaptación a distintos dispositivos.<br>**TB2**<br>Documentó el diseño y el registro de las entrevistas de validación y la evaluación heurística, con sus tablas de hallazgos y niveles de severidad.<br><br>**Sulca Silva, Melisa Geraldine**<br>**AV1**<br>Elaboró y documentó el User Persona y el Empathy Map del primer segmento, conectando sus características, motivaciones y frustraciones con la evidencia de las entrevistas.<br>**TB1**<br>Elaboró el wireframe y el mock-up de la Landing Page, documentando la distribución de contenidos, la jerarquía visual y los puntos de conversión.<br>**TB2**<br>Documentó evidencias de validación y hallazgos de la evaluación heurística, y apoyó el desarrollo de la aplicación móvil. | **AV1:** El equipo consolidó por escrito la evidencia de investigación, análisis de usuarios y modelado de la solución mediante artefactos trazables y comprensibles para distintas audiencias.<br>**TB1:** El equipo documentó de manera estructurada las decisiones de estilo, información, navegación y diseño de interfaces, produciendo una base común para la evaluación y evolución de los productos digitales.<br>**TB2:** El equipo documentó la implementación, las pruebas, el despliegue y la validación de la solución, de modo que cada evidencia pueda revisarse y reproducirse.<br>**TF:** El equipo documentó el cierre de la implementación en el Sprint 2, enlazando cada historia con su evidencia en producción, sus pruebas y los *commits* que la implementaron. |
 
 
 # Capítulo I: Introducción
@@ -4925,7 +4932,19 @@ El Sprint 2 cierra la implementación de SEMS. Toma lo que las entrevistas de va
 | Sprint 2 Velocity | 24 story points |
 | Sum of Story Points | 24 story points (6 historias de usuario, 16 tareas, 49 horas estimadas) |
 
-#### 7.2.2.2. Sprint Backlog 2
+#### 7.2.2.2. Aspect Leaders and Collaborators
+
+Cada aspecto del sprint tiene un líder (**L**), responsable de su avance y de la integración, y colaboradores (**C**) que aportan funcionalidades o revisión. La tabla refleja la autoría registrada en los repositorios y en el Sprint Backlog 2 (sección 7.2.2.3), donde las 16 tareas quedaron asignadas a un mismo integrante.
+
+| Team Member (Last Name, First Name) | GitHub Username | Web Services (Backend) | Web Application | Mobile Application | Landing Page | Documentación del informe |
+| :-- | :-- | :-: | :-: | :-: | :-: | :-: |
+| Encalada Salazar, Alexis | `Alexiz248` | L | L | L | L | L |
+| Goñe Araccata, Esther Abigail | `abigoe02` | — | — | — | — | — |
+| Gómez Flores, Daniela Araceli | `DanieGF1` | — | — | — | — | — |
+| Solis Santa Cruz, Giancarlo Rafael | `LucidVoid10` | — | — | — | — | — |
+| Sulca Silva, Melisa Geraldine | `MSS02204` | — | — | — | — | — |
+
+#### 7.2.2.3. Sprint Backlog 2
 
 El Sprint Backlog 2 agrupa las historias US45 a US50, que se incorporaron al Product Backlog (secciones 3.2 y 3.4) a partir de los hallazgos de la validación y de la integración pendiente entre los productos. El resto de historias del Product Backlog ya se encontraba implementado al cierre del Sprint 1. El tablero se gestiona en Trello con las mismas columnas del Sprint 1: *To-do*, *In-Process*, *To-Review* y *Done*.
 
@@ -4950,7 +4969,85 @@ El Sprint Backlog 2 agrupa las historias US45 a US50, que se incorporaron al Pro
 | 2 | US50 | Coherencia de los datos de medidores | T52 | Última lectura de los medidores en la web | Cada medidor muestra su última lectura y potencia, coherentes con el Resumen (H-06). | 4 | Encalada Salazar, Alexis | Done |
 | 2 | US50 | Coherencia de los datos de medidores | T53 | Equipos con lecturas en el Monitoreo móvil | El Monitoreo de la app móvil lista los equipos con lecturas atribuidas sin mostrar un error. | 4 | Encalada Salazar, Alexis | Done |
 
-#### 7.2.2.4. Testing Suite Evidence for Sprint Review
+#### 7.2.2.4. Development Evidence for Sprint Review
+
+Durante el Sprint 2 se implementaron las historias US45 a US50 en los cinco repositorios de la organización `SEMS-Emergentes`, con el mismo flujo del Sprint 1: cada cambio se desarrolla en una rama `feature/*`, `feat/*` o `fix/*`, se integra a `develop` mediante Pull Request con la CI en verde y pasa a `main` en una Pull Request de liberación. Tras la Sprint Review, entre el 01/12 y el 03/12, se integraron además las correcciones surgidas de recorridos completos de usuario sobre las aplicaciones desplegadas (registro, configuración, lecturas, alertas, planes, miembros y cierre de sesión).
+
+| Repositorio | Producto | Commits en el sprint (24/11 – 30/11) | Commits posteriores (01/12 – 03/12) | Principales incrementos |
+| :-- | :-- | :-: | :-: | :-- |
+| [SEMS-Backend](https://github.com/SEMS-Emergentes/SEMS-Backend) | Web Services (Spring Boot 3.3, Java 21) | 1 | 6 | Cupo de locales del plan Starter sin suscripción activa, límite de equipos por local, verificación de propiedad del local y del equipo en cada escritura, lectura de los datos de la organización por los miembros invitados (filtrada por local en el caso del supervisor) y local asociado a recomendaciones y alertas de demanda. |
+| [SEMS-Web-Application](https://github.com/SEMS-Emergentes/SEMS-Web-Application) | Web Application (Vue 3, Pinia) | 3 | 7 | Continuidad con la Landing Page (segmento y plan elegidos), enlaces a la Landing Page y a la app móvil, selector de local en el Resumen, ayudas de indicadores, última lectura de los medidores, permisos por rol de los miembros y correcciones de los recorridos de usuario. |
+| [SEMS-Mobile-App](https://github.com/SEMS-Emergentes/SEMS-Mobile-App) | Mobile Application (Kotlin, Jetpack Compose) | 1 | 4 | Enlaces a la web y a la Landing Page, ayudas de indicadores, Resumen con el primer local cargado, etiquetas en español, alertas de demanda identificadas como «Demanda», permisos por rol y bloqueo de funciones de pago tras una cancelación. |
+| [SEMS-Landing-Page](https://github.com/SEMS-Emergentes/SEMS-Landing-Page) | Landing Page (HTML, CSS, JavaScript) | 1 | 0 | Acceso «Iniciar sesión» y sección de descarga de la app móvil. |
+| [SEMS-Report](https://github.com/SEMS-Emergentes/SEMS-Report) | Informe del proyecto | 3 | 2 | Sprint Planning 2, Sprint Backlog 2, criterios de aceptación en Gherkin, propósito de diseño con tecnologías emergentes y estado de las tareas. |
+
+La tabla siguiente lista los *commits* del sprint (24/11/2026 – 30/11/2026), sin *commits* de *merge*:
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| SEMS-Backend | `fix/site-allowance-without-subscription` | `d659d41` | fix(subscriptions): apply the Starter site allowance when there is no active subscription | — | 29/11/2026 13:07 |
+| SEMS-Web-Application | `fix/user-walkthrough-findings` | `e6dadaf` | fix(devices): stop creating new equipment with the legacy meter type | — | 29/11/2026 15:57 |
+| SEMS-Web-Application | `feature/sprint2-web-integration` | `fdc648c` | feat(web): connect the web app with the landing page and the mobile app | — | 29/11/2026 13:21 |
+| SEMS-Web-Application | `fix/user-walkthrough-findings` | `2027ed5` | fix(web): resolve issues found in the user walkthrough | — | 29/11/2026 13:15 |
+| SEMS-Mobile-App | `feature/sprint2-mobile-integration` | `9896f6f` | feat(mobile): integrate the app with the web and landing page and fix the field-test findings | — | 29/11/2026 16:02 |
+| SEMS-Landing-Page | `feature/sprint2-landing-links` | `38af765` | feat(landing): add sign-in access and the mobile app download section | — | 29/11/2026 13:24 |
+| SEMS-Report | `docs/sprint-2-task-owners` | `d17080e` | docs(sprint-2): assign the sprint 2 tasks to Alexis and mark them for review | — | 29/11/2026 16:03 |
+| SEMS-Report | `docs/sprint-2-planning` | `8d61a75` | docs(references): sort the bibliography and add the sprint 2 board to the annexes | — | 24/11/2026 15:25 |
+| SEMS-Report | `docs/sprint-2-planning` | `d4fdf99` | docs(sprint-2): add the sprint 2 planning, backlog and acceptance criteria | — | 24/11/2026 15:24 |
+
+Correcciones integradas después de la Sprint Review (01/12/2026 – 03/12/2026), sin *commits* de *merge*:
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| SEMS-Backend | `feat/members-see-organization-data` | `a83ad5c` | feat(analytics): attach site to recommendations and demand alerts so supervisors see their own | — | 02/12/2026 22:20 |
+| SEMS-Backend | `feat/members-see-organization-data` | `56bdff6` | fix(alerts): word the inactivity alert so a one-minute rule reads naturally | — | 02/12/2026 19:12 |
+| SEMS-Backend | `feat/members-see-organization-data` | `8f92626` | fix(organizations): limit member actions and site comparison to the sites they reach | — | 02/12/2026 18:59 |
+| SEMS-Backend | `feat/members-see-organization-data` | `12e59d5` | feat(organizations): let invited members read their organization's data within their sites | — | 02/12/2026 18:51 |
+| SEMS-Backend | `fix/cross-account-access` | `0d9a31f` | fix(security): check site and device ownership on every write and stop self-granted admin | — | 02/12/2026 17:48 |
+| SEMS-Backend | `fix/plan-limits-in-backend` | `53f224c` | fix(devices): enforce the plan's device limit per site in the backend | — | 02/12/2026 15:00 |
+| SEMS-Web-Application | `fix/real-user-walkthrough` | `e4e1bfc` | fix(web): show the organization role in settings | — | 03/12/2026 01:23 |
+| SEMS-Web-Application | `fix/real-user-walkthrough` | `b4a7ba4` | fix(web): let devices skip brand, name thresholds, hide self-revoke and keep auth errors on screen | — | 03/12/2026 01:08 |
+| SEMS-Web-Application | `feat/members-see-organization-data` | `6ba1a1d` | feat(web): show invited members their organization's data and hide actions their role cannot take | — | 02/12/2026 19:02 |
+| SEMS-Web-Application | `fix/forecast-and-mobile-layout` | `9dea16b` | fix(web): break down the bill forecast and keep analytics inside small screens | — | 02/12/2026 17:58 |
+| SEMS-Web-Application | `fix/dashboard-new-account` | `855fb13` | fix(dashboard): draw every day of the chart and drop the unattributed device row | — | 02/12/2026 15:12 |
+| SEMS-Web-Application | `fix/device-form-errors` | `6ab0568` | fix(devices): use the backend's device statuses in the device card | — | 02/12/2026 15:07 |
+| SEMS-Web-Application | `fix/device-form-errors` | `2d9b789` | fix(devices): explain why the backend rejected a device | — | 02/12/2026 15:00 |
+| SEMS-Mobile-App | `fix/settings-organization-role` | `ca51ad2` | fix(mobile): show the organization role in settings and drop the add-device intro when editing | — | 03/12/2026 01:22 |
+| SEMS-Mobile-App | `feat/members-see-organization-data` | `2dd5b82` | feat(mobile): show invited members their organization's data and hide actions their role cannot take | — | 02/12/2026 19:12 |
+| SEMS-Mobile-App | `fix/today-and-fortnight-figures` | `5c689bb` | fix(mobile): stop showing the monthly total as today's and comparing against a near-empty fortnight | — | 02/12/2026 18:09 |
+| SEMS-Mobile-App | `fix/cancelled-plan-and-onboarding` | `9335a84` | fix(mobile): lock paid features after a cancellation and align device status labels | — | 02/12/2026 15:08 |
+| SEMS-Report | `docs/sprint-2-task-owners` | `969fe88` | docs(sprint-2): mark the merged sprint 2 tasks as done | — | 01/12/2026 04:40 |
+| SEMS-Report | `docs/design-purpose-n8n` | `1c52b91` | docs(design-purpose): explain the emerging technologies and the proposed use of n8n | — | 01/12/2026 04:33 |
+
+*Figura (Pull Requests integradas en SEMS-Web-Application entre el 24/11 y el 03/12)*
+<img src="assets/sprint2/prs-webapp.png" alt="Pull Requests integradas en SEMS-Web-Application" style="width: 100vw;">
+
+*Figura (Pull Requests integradas en SEMS-Mobile-App entre el 24/11 y el 03/12)*
+<img src="assets/sprint2/prs-mobile.png" alt="Pull Requests integradas en SEMS-Mobile-App" style="width: 100vw;">
+
+*Figura (Pull Requests integradas en SEMS-Backend entre el 24/11 y el 03/12)*
+<img src="assets/sprint2/prs-backend.png" alt="Pull Requests integradas en SEMS-Backend" style="width: 100vw;">
+
+
+#### 7.2.2.5. Testing Suite Evidence for Sprint Review
+
+La calidad del incremento se verifica en los mismos tres niveles del Sprint 1. Las pruebas automatizadas se ejecutan en GitHub Actions en cada Pull Request y en cada *push* a `develop` y `main` (sección 7.2.2.8).
+
+**Pruebas del backend (JUnit 5 + Spring Boot Test)** — 162 pruebas, 8 más que al cierre del Sprint 1. Las clases nuevas o ampliadas en el sprint son:
+
+| Clase de prueba | Pruebas | Qué verifica |
+| :-- | :-: | :-- |
+| `AccesoEntreCuentasTest` (nueva) | 6 | Una cuenta no puede leer ni modificar locales, equipos o medidores de otra, ni concederse el rol de administrador. |
+| `MiembrosVenLaOrganizacionTest` (nueva) | 1 | El operador ve los datos de la organización y el supervisor solo los de su local. |
+| `CupoDeEquiposTest` (nueva) | 1 | El backend rechaza un equipo que supera el límite por local del plan. |
+| `CupoDeLocalesTest` | 3 | Límite de locales del plan, incluido el local del plan Starter cuando no existe una suscripción activa. |
+| `CoherenciaYDatosValidosTest`, `DesgloseDeConsumoTest`, `MedidoresPorLocalTest` | 23 | Ampliadas con los nuevos rechazos y con el filtrado del consumo y de los medidores por los locales que alcanza la membresía. |
+
+**Pruebas de la aplicación móvil (JUnit, `testDebugUnitTest`)** — 320 pruebas, 10 más que al cierre del Sprint 1. Se añadieron `MiembroDeLaOrganizacionTest`, `NivelDelPlanTest`, `TipoDeAlertaTest` y `ConsumoSinEquipoTest`, y se ampliaron `DashboardTest`, `TodayConsumptionTest`, `DevicesListConsumptionTest` y `SettingsTest` para cubrir el consumo del día, el ahorro de la quincena, las etiquetas en español y los permisos por rol.
+
+**Aplicación web.** El workflow de CI ejecuta `npm run lint` (ESLint) y `npm run build` (Vite) en cada cambio.
+
+**Recorridos de usuario.** Antes de cada Pull Request de liberación se recorrieron las aplicaciones como lo haría un usuario real, con Playwright para la web y Robolectric para la app móvil: registro de una cuenta nueva, empresa, local, zona, medidor y su clave, equipos, envío de lecturas con el simulador del medidor, umbrales y alertas, compra y cancelación de plan, invitación y revocación de miembros con cada rol, idioma, tema y sesión vencida. Los errores encontrados se corrigieron en las Pull Requests listadas en la sección 7.2.2.4.
 
 **Pruebas de aceptación (Gherkin).** Los criterios de aceptación de las historias del Sprint 2 se escribieron como archivos `.feature` en la carpeta [`tests/features`](tests/features) de este repositorio, con el mismo formato del Sprint 1:
 
@@ -4962,6 +5059,114 @@ El Sprint Backlog 2 agrupa las historias US45 a US50, que se incorporaron al Pro
 | [`US48-identificacion-del-local.feature`](tests/features/US48-identificacion-del-local.feature) | US48 · Identificación del local consultado | 3 |
 | [`US49-terminologia-consistente.feature`](tests/features/US49-terminologia-consistente.feature) | US49 · Terminología consistente en español | 3 |
 | [`US50-coherencia-de-medidores.feature`](tests/features/US50-coherencia-de-medidores.feature) | US50 · Coherencia de los datos de medidores | 2 |
+
+#### 7.2.2.6. Execution Evidence for Sprint Review
+
+Al cierre del sprint los cinco artefactos están desplegados y enlazados entre sí: la Landing Page lleva a la aplicación web con el segmento y el plan elegidos, y la web y la app móvil se enlazan mutuamente. Las capturas de la web y de la Landing Page se tomaron en producción el 04/12/2026; las de la app móvil corresponden a la versión de `develop` ejecutada en las pruebas de interfaz con Robolectric.
+
+| User Story | Evidencia |
+| :-- | :-- |
+| US45 · Continuidad desde la Landing Page | El registro muestra el plan elegido en la Landing Page y, al iniciar sesión, Suscripción lo destaca como «Tu elección». La Landing Page ofrece «Iniciar sesión». |
+| US46 · Descarga de la app móvil | La Landing Page tiene una sección de descarga del APK; la web lo enlaza en «Descargar app Android». |
+| US47 · Explicación de indicadores | La web y la app explican junto a cada indicador el ahorro de la quincena (también cuando es negativo), la potencia contratada y el cargo por potencia. |
+| US48 · Identificación del local | El Resumen web muestra el local consultado con un selector; la app carga el primer local al iniciar sesión. |
+| US49 · Terminología en español | Planes, tipos de equipo y alertas con los mismos nombres en la web y en la app; las alertas de demanda se identifican como «Demanda». |
+| US50 · Coherencia de medidores | Cada medidor muestra su última lectura, su potencia y la hora de actualización, coherentes con el Resumen. |
+
+*Figura (Landing Page en producción con el acceso «Iniciar sesión»)*
+<img src="assets/sprint2/exec-landing-header.png" alt="Landing Page con acceso a iniciar sesión" style="width: 100vw;">
+
+*Figura (Sección de descarga de la app móvil en la Landing Page)*
+<img src="assets/sprint2/exec-landing-descarga.png" alt="Sección de descarga de la app en la Landing Page" style="width: 100vw;">
+
+*Figura (Registro de la aplicación web abierto desde el plan Business de la Landing Page)*
+<img src="assets/sprint2/exec-web-registro-plan.png" alt="Registro web con el plan elegido" style="width: 100vw;">
+
+*Figura (Suscripción destaca el plan elegido en la Landing Page)*
+<img src="assets/sprint2/exec-web-suscripcion-plan.png" alt="Suscripción con el plan elegido destacado" style="width: 100vw;">
+
+*Figura (Resumen de la aplicación web con el selector de local y las ayudas de los indicadores)*
+<img src="assets/sprint2/exec-web-resumen.png" alt="Resumen web con selector de local" style="width: 100vw;">
+
+*Figura (Monitoreo de la aplicación web: última lectura y potencia de cada medidor)*
+<img src="assets/sprint2/exec-web-monitoreo.png" alt="Monitoreo web con la última lectura de los medidores" style="width: 100vw;">
+
+*Figura (Configuración de la aplicación web con el rol en la organización y los enlaces a la Landing Page y a la app)*
+<img src="assets/sprint2/exec-web-configuracion.png" alt="Configuración web" style="width: 100vw;">
+
+
+*Figura (App móvil: Resumen, Monitoreo, Alertas y Configuración)*
+<p>
+<img src="assets/sprint2/exec-movil-resumen.png" alt="Resumen de la app móvil" width="24%">
+<img src="assets/sprint2/exec-movil-monitoreo.png" alt="Monitoreo de la app móvil" width="24%">
+<img src="assets/sprint2/exec-movil-alertas.png" alt="Alertas de la app móvil" width="24%">
+<img src="assets/sprint2/exec-movil-ajustes.png" alt="Configuración de la app móvil" width="24%">
+</p>
+
+El recorrido completo de las aplicaciones en funcionamiento se muestra en el video About-the-Product de la sección 7.4 (<https://youtu.be/fRiR1J3zPMw>).
+
+#### 7.2.2.7. Services Documentation Evidence for Sprint Review
+
+El Sprint 2 no añadió endpoints: modificó las reglas de autorización y algunos contratos de los existentes. La documentación OpenAPI se regenera con cada despliegue y sigue publicada en las mismas direcciones:
+
+- **Swagger UI:** <https://sems-backend-kgnm.onrender.com/swagger-ui.html>
+- **Especificación OpenAPI (JSON):** <https://sems-backend-kgnm.onrender.com/v3/api-docs>
+
+| Bounded Context | Verbo | Endpoint | Cambio en el sprint | Respuesta |
+| :-- | :-- | :-- | :-- | :-- |
+| IAM | `POST` | `/api/v1/auth/register` | El rol ya no se elige al registrarse: toda cuenta nueva es personal del establecimiento y los permisos se obtienen por membresía. | Usuario creado |
+| Organizations | `GET` | `/api/v1/users/{userId}/organizations` | Devuelve, además del rol, el titular de los datos de la organización (`owner_user_id`). | Organizaciones con rol y titular |
+| Organizations | `POST` | `/api/v1/organizations` | Rechaza una segunda organización para quien ya administra una. | `409 Conflict` |
+| Device Management | `POST` | `/api/v1/device-management/devices` | Aplica el límite de equipos por local del plan y exige permiso de gestión sobre el local. | Equipo o `409 Conflict` |
+| Device Management | `GET` | `/api/v1/device-management/users/{userId}/devices` | Los miembros invitados leen los equipos del titular; el supervisor solo los de su local. | Equipos |
+| Energy Monitoring | `POST` / `GET` | `/api/v1/energy-meters` · `/api/v1/energy-meters/user/{userId}` | Registrar un medidor exige permiso sobre el local; la lectura se abre a los miembros. | Medidor / medidores |
+| Energy Monitoring | `GET` | `/api/v1/energy-readings/range` y desgloses de consumo | Lecturas y consumos visibles para los miembros, filtrados por los locales que alcanzan. | Lecturas y consumos |
+| Demand & Alerting | `GET` | `/api/v1/users/{userId}/alerts` · `/thresholds` · `/inactivity-rules` | Visibles para los miembros; cada alerta indica su local (`siteId`). | Alertas, umbrales y reglas |
+| Analytics | `GET` | `/api/v1/analytics/recommendations/user/{userId}` y demás consultas del usuario | Visibles para los miembros; cada recomendación indica su local. | Recomendaciones, anomalías, ranking y proyección |
+| Subscriptions | `GET` | `/api/v1/subscriptions/users/{userId}` | Los miembros consultan el plan del titular, que define las funciones disponibles. | Suscripciones |
+
+Las operaciones de escritura siguen exigiendo el permiso del rol: el operador solo consulta, el supervisor gestiona su local y el administrador toda la organización. Los pagos y comprobantes continúan restringidos a su propietario.
+
+#### 7.2.2.8. Software Deployment Evidence for Sprint Review
+
+Los productos se despliegan con la configuración de la sección 7.1.4, sin cambios de plataforma respecto del Sprint 1. Cada Pull Request de liberación de `develop` a `main` publicó la nueva versión: Vercel desplegó la aplicación web, Render reconstruyó la SEMS API, GitHub Pages publicó la Landing Page y el workflow `apk.yml` regeneró el APK en la *release* `apk-latest` en cada integración a `develop`.
+
+| Producto | Plataforma | URL | Liberaciones del periodo |
+| :-- | :-- | :-- | :-- |
+| Landing Page | GitHub Pages | <https://sems-emergentes.github.io/SEMS-Landing-Page/> | Accesos a la web y sección de descarga de la app. |
+| Web Application | Vercel | <https://sems-web-application.vercel.app> | Pull Requests de liberación #39, #44 y #46. |
+| Web Services | Render (Docker) + Supabase (PostgreSQL) | <https://sems-backend-kgnm.onrender.com/swagger-ui.html> | Pull Requests de liberación #34 y #39. |
+| Mobile Application | GitHub Releases + Firebase App Distribution | <https://github.com/SEMS-Emergentes/SEMS-Mobile-App/releases/latest/download/sems.apk> | Pull Requests de liberación #21, #25 y #27; APK regenerado en cada integración a `develop`. |
+
+*Figura (Release `apk-latest` del APK generada por GitHub Actions)*
+<img src="assets/sprint2/deploy-apk-release.png" alt="Release apk-latest" style="width: 100vw;">
+
+*Figura (Ejecuciones de CI de la aplicación web)*
+<img src="assets/sprint2/ci-webapp.png" alt="Ejecuciones de CI de la aplicación web" style="width: 100vw;">
+
+*Figura (Ejecuciones de CI del backend)*
+<img src="assets/sprint2/ci-backend.png" alt="Ejecuciones de CI del backend" style="width: 100vw;">
+
+*Figura (Ejecuciones de CI y del APK de la aplicación móvil)*
+<img src="assets/sprint2/ci-mobile.png" alt="Ejecuciones de CI de la aplicación móvil" style="width: 100vw;">
+
+
+#### 7.2.2.9. Team Collaboration Insights during Sprint
+
+El gráfico consolida los *commits* de los cinco repositorios a partir de su historial de git, sin *commits* de *merge*, entre el inicio del sprint y la última corrección integrada.
+
+*Figura (Commits por día y repositorio durante el Sprint 2 y las correcciones posteriores)*
+<img src="assets/sprint2/insights-commits-sprint2.png" alt="Commits por día y repositorio en el Sprint 2" style="width: 100vw;">
+
+| Integrante | SEMS-Backend | SEMS-Web-Application | SEMS-Mobile-App | SEMS-Landing-Page | SEMS-Report | Total de commits |
+| :-- | :-: | :-: | :-: | :-: | :-: | :-: |
+| Encalada Salazar, Alexis | 7 | 10 | 5 | 1 | 5 | 28 |
+| Goñe Araccata, Esther Abigail | 0 | 0 | 0 | 0 | 0 | 0 |
+| Gómez Flores, Daniela Araceli | 0 | 0 | 0 | 0 | 0 | 0 |
+| Solis Santa Cruz, Giancarlo Rafael | 0 | 0 | 0 | 0 | 0 | 0 |
+| Sulca Silva, Melisa Geraldine | 0 | 0 | 0 | 0 | 0 | 0 |
+
+**Análisis.** La actividad se concentró en dos momentos: el 29/11, cuando se integraron las seis historias del sprint en la web, la app móvil, la Landing Page y el backend, y el 02/12, cuando los recorridos completos de usuario revelaron que los miembros invitados no veían los datos de su organización y que algunas reglas del plan solo se aplicaban en la interfaz. Todos los *commits* del periodo pertenecen a un mismo integrante, lo que repite y acentúa la concentración señalada en el Sprint 1: el conocimiento del código y el riesgo de continuidad recaen en una sola persona.
 
 ## 7.3. Validation Interviews
 
@@ -5422,6 +5627,17 @@ heurística son de terminología, claridad de indicadores y consistencia de etiq
 críticos, lo que respalda la continuidad del diseño y orienta el siguiente sprint hacia mejoras de
 redacción y orientación antes que hacia cambios de funcionalidad.
 
+**Sobre la implementación del Sprint 2**
+
+El Sprint 2 cerró las seis historias planificadas (24 story points), que atendían los hallazgos de
+la evaluación heurística y la continuidad entre la Landing Page, la aplicación web y la app móvil:
+un visitante llega a la web con el segmento y el plan que eligió, y los indicadores, los nombres de
+los planes y las etiquetas coinciden en ambas aplicaciones. Recorrer después las aplicaciones como
+lo haría un usuario real, con cada rol de la organización, mostró lo que las pruebas unitarias no
+cubrían: los miembros invitados no veían los datos de su organización y algunos límites del plan
+solo se aplicaban en la interfaz. Corregirlo llevó las reglas de acceso y los límites al backend,
+donde rigen para la web y la app por igual, con 162 pruebas en el backend y 320 en la app móvil.
+
 **Recomendaciones**
 
 
@@ -5433,10 +5649,14 @@ redacción y orientación antes que hacia cambios de funcionalidad.
   el enunciado, y reservar el español para el informe.
 - Vigilar en revisión de código que ningún módulo acceda a las tablas de otro: en un monolito
   modular la frontera depende de la disciplina del equipo y no del despliegue.
-- Priorizar en el siguiente sprint los hallazgos de la evaluación heurística (sección 7.3.3) y
-  verificar el origen de la inconsistencia observada en los valores de algunos medidores.
-- Repartir el desarrollo del backend y de la aplicación web entre más integrantes: en el Sprint 1
-  ambos recayeron en una sola persona, lo que concentra el conocimiento y el riesgo.
+- Repetir la evaluación heurística sobre la versión final: los hallazgos de la sección 7.3.3 se
+  atendieron en el Sprint 2 (US47 a US50), pero falta confirmarlo con usuarios.
+- Recorrer las aplicaciones con cada rol (administrador, supervisor y operador) antes de cada
+  liberación: en el Sprint 2 esos recorridos encontraron errores de permisos que las pruebas
+  unitarias no detectaban.
+- Repartir el desarrollo entre más integrantes: en el Sprint 1 el backend y la aplicación web
+  recayeron en una sola persona, y en el Sprint 2 también la app móvil, la Landing Page y el
+  informe, lo que concentra el conocimiento y el riesgo.
 - Mantener activo el plan de Render durante las evaluaciones o programar una petición de
   calentamiento, porque el arranque en frío del backend demora más de un minuto.
 - Incorporar n8n como orquestador de notificaciones en una siguiente versión, empezando por el
