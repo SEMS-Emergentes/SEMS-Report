@@ -33,7 +33,7 @@
 | Solis Santa Cruz, Giancarlo | U202318615 | Integrante |
 | Sulca Silva, Melisa Geraldine | U202224602 | Integrante |
 
-**Noviembre 2026**
+**Diciembre 2026**
 
 **Ciclo Académico:** 202620
 
@@ -81,6 +81,7 @@
 | 1.31 (TF) | 01/12/2026 | Encalada Salazar, Alexis | Desarrollo de<br>Sección 4.1.1. Design Purpose: papel de las tecnologías emergentes y uso propuesto de n8n<br>Recomendaciones y Bibliografía. |
 | 1.32 (TF) | 04/12/2026 | Encalada Salazar, Alexis | Desarrollo de<br>Secciones 7.2.2.2 y 7.2.2.4 a 7.2.2.9 del Sprint 2<br>Renumeración de las secciones 7.2.2.3 y 7.2.2.5<br>Conclusiones, recomendaciones y Student Outcome (TF). |
 | 1.33 (TF) | 04/12/2026 | Encalada Salazar, Alexis | Desarrollo de<br>Student Outcome (TF): comunicación oral y escrita de todos los integrantes. |
+| 1.34 (TF) | 04/12/2026 | Encalada Salazar, Alexis | Revisión de<br>Anexos A y B: video de la exposición final<br>Fecha de la portada. |
 
 ---
 
@@ -5701,6 +5702,7 @@ donde rigen para la web y la app por igual, con 162 pruebas en el backend y 320 
 | Primer Hito | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211g491_upc_edu_pe/IQDbU0RFA9H-QbkGfbfblYkVAa5583zaljIfZBcBkXGH-5c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2c9JBJ> | 9:18|
 | TB2 — TF 1ASI0728 202620 VIDEO | <https://youtu.be/wTp7IgfRqcA> | 10:58 |
 | About-the-Team — SEMS About the Team | <https://youtu.be/PaWbmEKbiR4> | 5:58 |
+| TF — Exposición final | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211g491_upc_edu_pe/IQBAqwR3mSqgSINb1mPqKOiUAaBpmAaeNS0L-LdIz2w1KoE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KR8tPB> | 12:50 |
 
 **Anexo B. Enlaces de los productos y repositorios**
 
@@ -5721,5 +5723,6 @@ donde rigen para la web y la app por igual, con 162 pruebas en el backend y 320 
 | Video About-the-Product | <https://youtu.be/fRiR1J3zPMw> |
 | Video About-the-Team | <https://youtu.be/PaWbmEKbiR4> |
 | Video de exposición TB2 | <https://youtu.be/wTp7IgfRqcA> |
+| Video de exposición TF | <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211g491_upc_edu_pe/IQBAqwR3mSqgSINb1mPqKOiUAaBpmAaeNS0L-LdIz2w1KoE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KR8tPB> |
 
 
